@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Discover and preview useful study ebooks on AetherFall.">
+  <title>AetherFall — Study Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Aether<span class="brand-light">Fall</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">Home</a>
+        <a href="#library">Library</a>
+        <a href="#about">About</a>
+        <a href="mailto:hello@aetherfall.example">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL STUDY LIBRARY</span>
+        <h1>Learn more.<br><span>Carry less.</span></h1>
+        <p>Explore carefully selected study books, helpful notes and digital resources — all in one simple library.</p>
+        <a class="button button-primary" href="#library">Explore library <span aria-hidden="true">↗</span></a>
+        <div class="hero-meta"><span>✦ Easy previews</span><span>✦ Free & paid resources</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative book illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-note note-one">READ · LEARN · GROW</div>
+        <div class="book-stack">
+          <div class="book book-back"><span>IDEAS<br>IN MOTION</span></div>
+          <div class="book book-mid"><span>THE ART OF<br>LEARNING</span></div>
+          <div class="book book-front"><small>AETHERFALL LIBRARY</small><strong>Knowledge<br>starts here.</strong><i>VOL. 01</i></div>
+        </div>
+        <div class="floating-note note-two">A BETTER WAY TO STUDY ✦</div>
+      </div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">THE COLLECTION</span><h2>Explore the library</h2><p>Find a resource and open it to view details and sample pages.</p></div>
+          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search books..." aria-label="Search books"></label>
+        </div>
+        <div class="filter-row" id="filterRow">
+          <button class="filter-chip selected" data-filter="All">All books</button>
+          <button class="filter-chip" data-filter="Biology">Biology</button>
+          <button class="filter-chip" data-filter="Zoology">Zoology</button>
+          <button class="filter-chip" data-filter="Botany">Botany</button>
+          <button class="filter-chip" data-filter="Science">Science</button>
+          <button class="filter-chip" data-filter="Notes">Notes</button><button class="filter-chip" data-filter="Physics">Physics</button>
+<button class="filter-chip" data-filter="Chemistry">Chemistry</button>
+<button class="filter-chip" data-filter="Mathematics">Mathematics</button>
+<button class="filter-chip" data-filter="NEET">NEET</button>
+<button class="filter-chip" data-filter="JEE">JEE</button>
+<button class="filter-chip" data-filter="Sample Papers">Sample Papers</button>
+<button class="filter-chip" data-filter="Previous Year Papers">Previous Year Papers</button>
+        </div>
+        <div class="book-grid" id="bookGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No books found. Try another search.</p>
+      </div>
+    </section>
+
+    <section class="about-section container" id="about">
+      <div class="about-icon">✦</div><div><span class="eyebrow">ABOUT AETHERFALL</span><h2>A little more clarity in your learning journey.</h2><p>AetherFall is a simple digital shelf for study resources. Every listing can include a description, access option and preview pages before you decide to download.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>Aether<span class="brand-light">Fall</span></span></a> <a href="https://syeduzair.netlify.app" class="footname">  <span>©  <span id="year"></span> AetherFall | Crafted by Syed Uzair. All Rights Reserved.</span></a> </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
